@@ -1,0 +1,86 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.left-users-sidebar {
+  max-width: 400px;
+  width: 370px;
+  height: 100vh;
+  background-color: #052f83;
+  color: #ffffff;
+  left: 0;
+  top: 0;
+  flex-direction: column;
+  border-right: 1px solid gray;
+  padding-left: 10px;
+}
+
+
+.users-list {
+  display: flex;
+  flex-direction: column;
+  overflow-y: auto;
+}
+
+.user-item {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  background-color: #ffffff00;
+  padding-left: 10px;
+  padding-top: 5px;
+  padding-bottom: 5px;
+  border-radius: 5px;
+  transition: all 0.3s;
+  position: relative;
+  border-bottom: 1px solid white
+}
+
+.user-item:hover {
+  background-color: #ffffff30;
+}
+
+.dot-online {
+  position: absolute;
+  width: 13px;
+  height: 13px;
+  border-radius: 50%;
+  background-color: rgb(7, 187, 7);
+  border: 1px solid white;
+  top: 50px;
+  left: 52px;
+}
+
+.status {
+  color: rgba(0, 255, 0, 0.728);
+}
+
+.status-off {
+  color: gray;
+}
+
+.user-info {
+  width: 170px;
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.profile-user {
+  object-fit: cover;
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+}
+
+.title{
+  padding-left: 110px;
+  border-bottom: 2px solid white;
+  margin-top: 20px;
+  font-size: 30px;
+}

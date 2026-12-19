@@ -1,0 +1,25 @@
+.user-info-box{
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding-top: 20px;
+    border-bottom: 1px solid white;
+    color: white;
+    width: 250px;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    background-color: #ffffff00;
+    padding-bottom: 5px;
+    border-radius: 5px;
+    transition: all 0.3s;
+    position: relative;
+    border-bottom: 1px solid white;
+
+}
+
+.user-info-box:hover {
+    background-color: #ffffff30;
+}
+

@@ -1,0 +1,28 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  font-family: "Roboto", sans-serif;
+}
+
+.app-flex {
+  display: flex;
+}
+/* .App {
+  display: flex;
+  justify-content: space-between;
+
+  width: 100%;
+  height: 100vh;
+} */
+
+*::-webkit-scrollbar {
+  display: none;
+}
+
+:root {
+  --inputCalor: rgba(10, 15, 85, 0.5);
+  --cardColor: rgba(240, 240, 240, 0.45);
+  --profileShadow: 0px 4px 20px 2px rgba(0, 0, 0, 0.25);
+  --buttonBg: linear-gradient(100deg, #25cff9 8%, #0ca3cd 50%);
+}
